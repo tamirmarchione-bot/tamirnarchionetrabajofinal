@@ -1,0 +1,90 @@
+body{background-image: url(imagenes/Inteligencia-cognitiva-e-inteligencia-artificial.jpg) ;}
+
+
+.info-box {
+  background: #e0f7fa; /* color de fondo */
+  border: 3px solid #00796b; /* color del marco */
+  border-radius: 16px;
+  padding: 32px;
+  width: 100%;
+  max-width: 100%;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  color: #004d40;
+  font-weight: bold;
+}
+
+
+.centrado {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+   background-color: rgba(30, 152, 69, 0.436); /* Fondo semitransparente */
+  padding: 16px; /* Espacio alrededor del texto */
+  border-radius: 8px; /* Bordes redondeados */
+}
+
+.info-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.sec.sec1 {
+  color: #11b7ee; /* Contraste alto para el texto */
+  background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente */
+  padding: 16px; /* Espacio alrededor del texto */
+  border-radius: 8px; /* Bordes redondeados */
+}
+
+/* Caja, color y contraste para la sección de historia */
+.ia-historia {
+  background: linear-gradient(135deg, #fffbe7 60%, #ffe082 100%);
+  margin: 24px 0;
+}
+.ia-historia-box {
+  background: #fffde7;
+  border: 3px solid #fbc02d;
+  color: #795548;
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(251, 192, 45, 0.13);
+  padding: 32px;
+  font-weight: bold;
+}
+
+/* Caja, color y contraste para la sección de inicios */
+.ia-inicios {
+  background: linear-gradient(135deg, #f3e5f5 60%, #ce93d8 100%);
+  margin: 24px 0;
+}
+.ia-inicios-box {
+  background: #f8bbd0;
+  border: 3px solid #8e24aa;
+  color: #4a148c;
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(142, 36, 170, 0.13);
+  padding: 32px;
+  font-weight: bold;
+}
+
+/* Caja, color y contraste para la sección moderna */
+.ia-moderna {
+  background: linear-gradient(135deg, #e3f2fd 60%, #90caf9 100%);
+  margin: 24px 0;
+}
+.ia-moderna-box {
+  background: #e1f5fe;
+  border: 3px solid #0288d1;
+  color: #01579b;
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(2, 136, 209, 0.13);
+  padding: 32px;
+  font-weight: bold;
+}
+
+footer{text-align: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #11b7ee;
+}
